@@ -1,0 +1,21 @@
+Job Title: Python Developer (Data & Automation)
+
+About the role
+We are looking for a Python Developer to build data pipelines, automation scripts
+and small NLP features for our HR Tech platform. You will work with analysts and
+product managers to turn messy data into useful tools.
+
+Responsibilities
+- Develop and maintain Python applications and automation scripts
+- Build data processing pipelines using Pandas and NumPy
+- Create REST APIs using Flask or FastAPI
+- Write SQL queries to extract and analyse data from relational databases
+- Apply machine learning and NLP techniques using scikit-learn
+- Use Git and GitHub for version control and collaborate in an Agile team
+
+Requirements
+- Bachelor's degree in Computer Science, IT or a related field
+- 1+ years of experience with Python programming
+- Strong knowledge of Pandas, NumPy, SQL and Git
+- Experience with machine learning, scikit-learn or NLP is a plus
+- Good communication and problem solving skills

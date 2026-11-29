@@ -1,0 +1,13 @@
+Rank,Candidate,File,Email,Skill Match %,TF-IDF Similarity %,Experience (yrs),Education,Final Score,Matched Skills,Missing Skills,Missing Must-Haves,Decision
+1,Aarav Sharma,aarav_sharma.pdf,aarav.sharma@example.com,91.7,65.0,3.0,bachelor,82.8,"python, pandas, numpy, sql, git, scikit-learn, machine learning, nlp, flask, rest api, regex",fastapi,,Shortlist
+2,Rohan Mehta,rohan_mehta.txt,rohan.mehta@example.com,83.3,30.4,4.0,master,69.8,"python, pandas, numpy, sql, git, scikit-learn, machine learning, nlp, fastapi, rest api","flask, regex",,Shortlist
+3,Priya Kulkarni,priya_kulkarni.pdf,priya.kulkarni@example.com,66.7,40.9,3.0,master,64.6,"python, pandas, numpy, sql, git, scikit-learn, machine learning, regex","nlp, flask, fastapi, rest api",,Shortlist
+4,Vikram Singh,vikram_singh.pdf,vikram.singh@example.com,66.7,28.3,6.0,bachelor,59.3,"python, pandas, sql, git, flask, fastapi, rest api, regex","numpy, scikit-learn, machine learning, nlp",,Review
+5,Diya Patel,diya_patel.docx,diya.patel@example.com,41.7,35.5,2.0,bachelor,49.0,"python, pandas, numpy, sql, git","scikit-learn, machine learning, nlp, flask, fastapi, rest api, regex",,Review
+6,Sneha Iyer,sneha_iyer.pdf,sneha.iyer@example.com,66.7,23.5,0.0,bachelor,47.9,"python, pandas, numpy, sql, git, flask, rest api, regex","scikit-learn, machine learning, nlp, fastapi",,Review
+7,Neha Joshi,neha_joshi.txt,neha.joshi@example.com,33.3,17.1,1.0,bachelor,39.3,"python, sql, git, rest api","pandas, numpy, scikit-learn, machine learning, nlp, flask, fastapi, regex",pandas,Reject
+8,Karan Verma,karan_verma.docx,karan.verma@example.com,33.3,13.2,5.0,bachelor,38.1,"python, sql, git, rest api","pandas, numpy, scikit-learn, machine learning, nlp, flask, fastapi, regex",pandas,Reject
+9,Meera Nair,meera_nair.txt,meera.nair@example.com,16.7,13.9,2.0,bachelor,30.0,"python, git","pandas, numpy, sql, scikit-learn, machine learning, nlp, flask, fastapi, rest api, regex","pandas, sql",Reject
+10,Ananya Gupta,ananya_gupta.docx,ananya.gupta@example.com,0.0,7.1,4.0,master,21.1,,"python, pandas, numpy, sql, git, scikit-learn, machine learning, nlp, flask, fastapi, rest api, regex","python, pandas, sql",Reject
+11,Arjun Reddy,arjun_reddy.txt,arjun.reddy@example.com,16.7,10.3,0.0,bachelor,18.9,"python, git","pandas, numpy, sql, scikit-learn, machine learning, nlp, flask, fastapi, rest api, regex","pandas, sql",Reject
+12,Sahil Khan,sahil_khan.docx,sahil.khan@example.com,0.0,3.4,3.0,bachelor,18.5,,"python, pandas, numpy, sql, git, scikit-learn, machine learning, nlp, flask, fastapi, rest api, regex","python, pandas, sql",Reject

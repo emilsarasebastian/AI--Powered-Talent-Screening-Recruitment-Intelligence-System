@@ -1,0 +1,30 @@
+======================================================================
+ AUTOMATED RESUME SCREENING TOOL
+======================================================================
+[1/4] Job description loaded (156 words)
+      Required skills (12): python, pandas, numpy, sql, git, scikit-learn, machine learning, nlp, flask, fastapi, rest api, regex
+      Must-have: python, pandas, sql
+[2/4] Extracted text from 12 resumes
+[3/4] Scoring and ranking complete
+
+ Rank      Candidate  Skill Match %  TF-IDF Similarity %  Final Score  Decision
+    1   Aarav Sharma           91.7                 65.0         82.8 Shortlist
+    2    Rohan Mehta           83.3                 30.4         69.8 Shortlist
+    3 Priya Kulkarni           66.7                 40.9         64.6 Shortlist
+    4   Vikram Singh           66.7                 28.3         59.3    Review
+    5     Diya Patel           41.7                 35.5         49.0    Review
+    6     Sneha Iyer           66.7                 23.5         47.9    Review
+    7     Neha Joshi           33.3                 17.1         39.3    Reject
+    8    Karan Verma           33.3                 13.2         38.1    Reject
+    9     Meera Nair           16.7                 13.9         30.0    Reject
+   10   Ananya Gupta            0.0                  7.1         21.1    Reject
+   11    Arjun Reddy           16.7                 10.3         18.9    Reject
+   12     Sahil Khan            0.0                  3.4         18.5    Reject
+
+Summary: Shortlist: 3 | Review: 3 | Reject: 6
+
+[4/4] Reports saved:
+      ranking      -> outputs/ranking_report.csv
+      shortlisted  -> outputs/shortlisted_candidates.csv
+      rejected     -> outputs/rejected_candidates.csv
+      chart        -> outputs/score_chart.png

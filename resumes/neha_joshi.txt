@@ -1,0 +1,14 @@
+Neha Joshi
+Email: neha.joshi@example.com | Phone: +91 98765 43210
+
+SUMMARY
+Backend developer with 1 year of Python experience.
+
+SKILLS
+Python, Django, SQL, Git, REST API
+
+EXPERIENCE
+Junior Developer, CodeBase (1 year): built Django REST API endpoints and wrote SQL queries.
+
+EDUCATION
+B.Sc in Computer Science

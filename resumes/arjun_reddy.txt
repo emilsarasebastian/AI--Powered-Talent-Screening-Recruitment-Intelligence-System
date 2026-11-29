@@ -1,0 +1,15 @@
+Arjun Reddy
+Email: arjun.reddy@example.com | Phone: +91 98765 43210
+
+SUMMARY
+Computer science student seeking a Python internship.
+
+SKILLS
+Python, Git, HTML, CSS, C++
+
+EXPERIENCE
+Project: Calculator and to-do app in Python.
+Project: Personal portfolio website.
+
+EDUCATION
+B.Tech in Computer Science (pursuing)

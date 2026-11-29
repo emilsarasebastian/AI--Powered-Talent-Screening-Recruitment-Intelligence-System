@@ -1,0 +1,4 @@
+Rank,Candidate,File,Email,Skill Match %,TF-IDF Similarity %,Experience (yrs),Education,Final Score,Matched Skills,Missing Skills,Missing Must-Haves,Decision
+1,Aarav Sharma,aarav_sharma.pdf,aarav.sharma@example.com,91.7,65.0,3.0,bachelor,82.8,"python, pandas, numpy, sql, git, scikit-learn, machine learning, nlp, flask, rest api, regex",fastapi,,Shortlist
+2,Rohan Mehta,rohan_mehta.txt,rohan.mehta@example.com,83.3,30.4,4.0,master,69.8,"python, pandas, numpy, sql, git, scikit-learn, machine learning, nlp, fastapi, rest api","flask, regex",,Shortlist
+3,Priya Kulkarni,priya_kulkarni.pdf,priya.kulkarni@example.com,66.7,40.9,3.0,master,64.6,"python, pandas, numpy, sql, git, scikit-learn, machine learning, regex","nlp, flask, fastapi, rest api",,Shortlist

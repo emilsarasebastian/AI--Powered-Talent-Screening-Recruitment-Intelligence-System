@@ -1,0 +1,14 @@
+# One skill per line. Lines starting with # are ignored.
+# Append "*" to mark a skill as MUST-HAVE (a missing must-have blocks auto-shortlisting).
+python*
+pandas*
+numpy
+sql*
+git
+scikit-learn
+machine learning
+nlp
+flask
+fastapi
+rest api
+regex

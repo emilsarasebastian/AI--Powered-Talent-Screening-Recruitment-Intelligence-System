@@ -1,0 +1,15 @@
+Meera Nair
+Email: meera.nair@example.com | Phone: +91 98765 43210
+
+SUMMARY
+Frontend developer with 2 years of experience.
+
+SKILLS
+JavaScript, HTML, CSS, React, Node.js, Git
+
+EXPERIENCE
+Frontend Developer, PixelCraft (2 years): built responsive websites using React and CSS.
+Basic Python scripting.
+
+EDUCATION
+Bachelor of Computer Applications

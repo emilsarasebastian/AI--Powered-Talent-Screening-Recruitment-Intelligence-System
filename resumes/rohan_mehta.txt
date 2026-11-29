@@ -1,0 +1,15 @@
+Rohan Mehta
+Email: rohan.mehta@example.com | Phone: +91 98765 43210
+
+SUMMARY
+Machine learning engineer with 4 years of experience in NLP and deep learning.
+
+SKILLS
+Python, NumPy, Pandas, scikit-learn, TensorFlow, PyTorch, NLP, Machine Learning, FastAPI, Docker, Git
+
+EXPERIENCE
+ML Engineer, TextAI Labs (4 years): trained NLP classification models, deployed FastAPI REST API services in Docker.
+Worked with PostgreSQL for feature storage.
+
+EDUCATION
+M.Tech in Artificial Intelligence
